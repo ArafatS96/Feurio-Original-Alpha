@@ -1,0 +1,7 @@
+Feurio Control 1.0.2
+Production URL: https://feurio-control.onrender.com/
+87/87 automated bot tests passed, including new origin accepted and obsolete origin rejected.
+Android UI syntax passed; APK signature and alignment verified; signing certificate matches 1.0.1.
+Embedded APK hostname checked; prior hostname absent.
+Simulated AutoMod retry and 503 lines reproduced in successful automated tests.
+Live public root returned OK in web lookup; live healthz, physical installation, authenticated Discord activity and pairing not verified.
